@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>djmixxer: послушать, как сводит</title>
+<meta name="description" content="Шесть коротких примеров, как djmixxer сам сводит песни на Mac.">
+<link rel="icon" href="images/icon.png">
+<style>
+:root{color-scheme:dark;--bg:#1a1b1f;--card:#24262b;--ink:#f0f0f2;--dim:#a7a9b2;--gold:#e0b04a;--blue:#6b95ee}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font:17px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif}
+main{max-width:860px;margin:0 auto;padding:40px 20px 64px}
+header{display:flex;align-items:center;gap:18px;margin-bottom:32px}
+header img{width:72px;height:72px;flex:none}
+h1{font-size:30px;line-height:1.15;letter-spacing:-.4px;text-wrap:balance}
+header p{color:var(--dim);margin-top:4px}
+article{background:var(--card);border-radius:18px;overflow:hidden;margin-bottom:22px;scroll-margin-top:20px}
+article:target{outline:2px solid var(--gold)}
+.v video{display:block;width:100%;height:auto;aspect-ratio:1280/520;cursor:pointer;background:var(--bg)}
+.row{display:flex;align-items:center;gap:16px;padding:16px 20px}
+.row>div{flex:1;min-width:0}
+h2{font-size:19px;line-height:1.25}
+.row p{color:var(--dim);font-size:15px;margin-top:2px}
+time{color:var(--dim);font-size:15px;font-variant-numeric:tabular-nums;white-space:nowrap}
+button{flex:none;width:52px;height:52px;border:0;border-radius:50%;background:var(--gold);cursor:pointer;display:grid;place-items:center}
+button:hover{filter:brightness(1.1)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+svg{width:26px;height:26px;fill:#1a1b1f}
+.pa,.on .pl{display:none}.on .pa{display:inline}
+footer{color:var(--dim);font-size:15px;margin-top:32px}
+footer p+p{margin-top:8px}
+a{color:var(--gold)}
+@media(max-width:560px){main{padding-top:24px}h1{font-size:24px}.row{padding:14px;gap:4px 12px;flex-wrap:wrap}.row>div{flex-basis:calc(100% - 64px)}time{margin-left:64px}header img{width:56px;height:56px}}
+</style>
+</head>
+<body>
+<main>
+<header><img src="images/icon.png" alt="" width="72" height="72"><div><h1>Послушай, как djmixxer сводит</h1><p>Нажми на волну, и заиграет с этого места. Светлая область показывает сведение.</p></div></header>
+
+<article id="omut-jet">
+  <div class="v"><video src="examples/omut-jet.mp4" poster="examples/omut-jet.webp" preload="none" playsinline width="1280" height="520"></video></div>
+  <div class="row"><button type="button" aria-label="Играть: Омут → Jet"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+  <div><h2>Омут → Jet</h2><p>Jet поёт на бите «Омута», потом меняется и сам бит.</p></div><time>0:26</time></div>
+</article>
+<article id="gospodryad-jet">
+  <div class="v"><video src="examples/gospodryad-jet.mp4" poster="examples/gospodryad-jet.webp" preload="none" playsinline width="1280" height="520"></video></div>
+  <div class="row"><button type="button" aria-label="Играть: Гос.Подряд → Jet"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+  <div><h2>Гос.Подряд → Jet</h2><p>Новый голос встаёт на старый бит вместо следующей строчки.</p></div><time>0:26</time></div>
+</article>
+<article id="gospodryad-jet-novyj-bit">
+  <div class="v"><video src="examples/gospodryad-jet-novyj-bit.mp4" poster="examples/gospodryad-jet-novyj-bit.webp" preload="none" playsinline width="1280" height="520"></video></div>
+  <div class="row"><button type="button" aria-label="Играть: Гос.Подряд → Jet"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+  <div><h2>Гос.Подряд → Jet</h2><p>Наоборот: бит уже от Jet, а допевает ещё старая песня.</p></div><time>0:26</time></div>
+</article>
+<article id="trilogiya-dinastiya">
+  <div class="v"><video src="examples/trilogiya-dinastiya.mp4" poster="examples/trilogiya-dinastiya.webp" preload="none" playsinline width="1280" height="520"></video></div>
+  <div class="row"><button type="button" aria-label="Играть: Трилогия → ДИНАСТИЯ"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+  <div><h2>Трилогия → ДИНАСТИЯ</h2><p>Старый бит, новый голос. Место программа выбрала сама.</p></div><time>0:35</time></div>
+</article>
+<article id="lamour-toujours-mezhdunarodnaya">
+  <div class="v"><video src="examples/lamour-toujours-mezhdunarodnaya.mp4" poster="examples/lamour-toujours-mezhdunarodnaya.webp" preload="none" playsinline width="1280" height="520"></video></div>
+  <div class="row"><button type="button" aria-label="Играть: L&#x27;Amour Toujours → Международная"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+  <div><h2>L&#x27;Amour Toujours → Международная</h2><p>Темпы разные, программа подводит их незаметно.</p></div><time>0:37</time></div>
+</article>
+<article id="superfresh-trilogiya">
+  <div class="v"><video src="examples/superfresh-trilogiya.mp4" poster="examples/superfresh-trilogiya.webp" preload="none" playsinline width="1280" height="520"></video></div>
+  <div class="row"><button type="button" aria-label="Играть: Суперфреш 2.0 → Трилогия"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="pl" d="M8 5.5v13l11-6.5z"/><path class="pa" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg></button>
+  <div><h2>Суперфреш 2.0 → Трилогия</h2><p>Песни меняются бит в бит, бас передаётся плавно.</p></div><time>0:33</time></div>
+</article>
+<footer><p><a href="https://github.com/22Warm-XD/djmixxer/releases/latest">Скачать djmixxer</a> · <a href="https://github.com/22Warm-XD/djmixxer">Код и описание на GitHub</a></p>
+<p>Это короткие отрывки, чтобы показать работу программы. Права на песни принадлежат их авторам и исполнителям.</p></footer>
+</main>
+<script>
+const all=[...document.querySelectorAll('article')],mm=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+for(const a of all){
+  const v=a.querySelector('video'),b=a.querySelector('button'),t=a.querySelector('time');
+  const show=()=>{const on=!v.paused&&!v.ended;a.classList.toggle('on',on);b.setAttribute('aria-label',(on?'Пауза: ':'Играть: ')+a.querySelector('h2').textContent)};
+  const time=()=>t.textContent=mm(v.currentTime)+(v.duration?' / '+mm(v.duration):'');
+  const play=()=>{for(const o of all)if(o!==a)o.querySelector('video').pause();v.play().catch(e=>{if(e.name!=='AbortError')t.textContent='Не загрузилось'})};
+  b.onclick=()=>v.paused||v.ended?play():v.pause();
+  v.onclick=e=>{
+    const r=v.getBoundingClientRect(),x=(e.clientX-r.left)/r.width*1280,y=(e.clientY-r.top)/r.height*520;
+    if(y<200||y>435||x<60||x>1220)return b.onclick();
+    const go=()=>{v.currentTime=(x-60)/1160*v.duration;play()};
+    if(v.readyState)go();else{v.addEventListener('loadedmetadata',go,{once:true});v.load()}
+  };
+  v.onplay=v.onpause=v.onended=show;v.ontimeupdate=v.onloadedmetadata=time;
+}
+</script>
+</body>
+</html>

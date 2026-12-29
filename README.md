@@ -22,13 +22,13 @@
 
 ## Послушать, как сводит
 
-Нажми на карточку: скачается короткий ролик со звуком. Светлая область на волне показывает, где идёт сведение.
+Нажми на карточку: откроется [страница с плеером](https://22warm-xd.github.io/djmixxer/). Светлая область на волне показывает, где идёт сведение.
 
 | | |
 |:---:|:---:|
-| [![Омут → Jet](docs/examples/omut-jet.webp)](https://github.com/22Warm-XD/djmixxer/raw/main/docs/examples/omut-jet.mp4)<br>**Омут → Jet**<br>Jet поёт на бите «Омута», потом меняется и бит | [![Гос.Подряд → Jet](docs/examples/gospodryad-jet.webp)](https://github.com/22Warm-XD/djmixxer/raw/main/docs/examples/gospodryad-jet.mp4)<br>**Гос.Подряд → Jet**<br>Новый голос встаёт вместо следующей строчки |
-| [![Гос.Подряд → Jet на новом бите](docs/examples/gospodryad-jet-novyj-bit.webp)](https://github.com/22Warm-XD/djmixxer/raw/main/docs/examples/gospodryad-jet-novyj-bit.mp4)<br>**Гос.Подряд → Jet, на новом бите**<br>Бит уже от Jet, а допевает старая песня | [![Трилогия → ДИНАСТИЯ](docs/examples/trilogiya-dinastiya.webp)](https://github.com/22Warm-XD/djmixxer/raw/main/docs/examples/trilogiya-dinastiya.mp4)<br>**Трилогия → ДИНАСТИЯ**<br>Старый бит, новый голос |
-| [![L'Amour Toujours → Международная](docs/examples/lamour-toujours-mezhdunarodnaya.webp)](https://github.com/22Warm-XD/djmixxer/raw/main/docs/examples/lamour-toujours-mezhdunarodnaya.mp4)<br>**L'Amour Toujours → Международная**<br>Темпы разные, подводятся незаметно | [![Суперфреш 2.0 → Трилогия](docs/examples/superfresh-trilogiya.webp)](https://github.com/22Warm-XD/djmixxer/raw/main/docs/examples/superfresh-trilogiya.mp4)<br>**Суперфреш 2.0 → Трилогия**<br>Бит в бит, бас передаётся плавно |
+| [![Омут → Jet](docs/examples/omut-jet.webp)](https://22warm-xd.github.io/djmixxer/#omut-jet)<br>**Омут → Jet**<br>Jet поёт на бите «Омута», потом меняется и бит | [![Гос.Подряд → Jet](docs/examples/gospodryad-jet.webp)](https://22warm-xd.github.io/djmixxer/#gospodryad-jet)<br>**Гос.Подряд → Jet**<br>Новый голос встаёт вместо следующей строчки |
+| [![Гос.Подряд → Jet на новом бите](docs/examples/gospodryad-jet-novyj-bit.webp)](https://22warm-xd.github.io/djmixxer/#gospodryad-jet-novyj-bit)<br>**Гос.Подряд → Jet, на новом бите**<br>Бит уже от Jet, а допевает старая песня | [![Трилогия → ДИНАСТИЯ](docs/examples/trilogiya-dinastiya.webp)](https://22warm-xd.github.io/djmixxer/#trilogiya-dinastiya)<br>**Трилогия → ДИНАСТИЯ**<br>Старый бит, новый голос |
+| [![L'Amour Toujours → Международная](docs/examples/lamour-toujours-mezhdunarodnaya.webp)](https://22warm-xd.github.io/djmixxer/#lamour-toujours-mezhdunarodnaya)<br>**L'Amour Toujours → Международная**<br>Темпы разные, подводятся незаметно | [![Суперфреш 2.0 → Трилогия](docs/examples/superfresh-trilogiya.webp)](https://22warm-xd.github.io/djmixxer/#superfresh-trilogiya)<br>**Суперфреш 2.0 → Трилогия**<br>Бит в бит, бас передаётся плавно |
 
 Это короткие отрывки, чтобы показать работу программы. Права на песни принадлежат их авторам и исполнителям.
 
